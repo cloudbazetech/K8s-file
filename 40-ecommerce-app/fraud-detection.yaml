@@ -19,7 +19,7 @@ spec:
       enableServiceLinks: false
       containers:
         - name: fraud-detection
-          image: 060647991200.dkr.ecr.us-east-2.amazonaws.com/ecomerce/fraud-detection:latest
+          image: 173291123170.dkr.ecr.us-east-2.amazonaws.com/ecommerce/fraud-detection:latest
           envFrom:
             - configMapRef:
                 name: app-env
